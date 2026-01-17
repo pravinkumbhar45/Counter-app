@@ -1,0 +1,29 @@
+<div class="container">
+  <h2>Angular Counter</h2>
+
+  <div class="count">
+    {{ count$ | async }}
+  </div>
+
+  <div class="buttons">
+    <button mat-raised-button color="primary" (click)="increment()">
+      Increment
+    </button>
+
+    <button mat-raised-button color="accent" (click)="decrement()">
+      Decrement
+    </button>
+
+    <button
+      mat-raised-button
+      color="warn"
+      (click)="undo()"
+      [disabled]="!canUndo()">
+      Undo
+    </button>
+
+    <button mat-stroked-button (click)="reset()">
+      Reset
+    </button>
+  </div>
+</div>

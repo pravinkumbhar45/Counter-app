@@ -1,0 +1,17 @@
+.container {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.count {
+  font-size: 52px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
